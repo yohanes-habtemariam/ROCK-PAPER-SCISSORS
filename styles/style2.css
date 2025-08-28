@@ -1,0 +1,160 @@
+ body {
+      background-color: rgb(25, 25, 25);
+      font-family: arial;
+    }
+
+   
+
+    .title {
+      color: rgb(253, 251, 242);
+      font-weight: 700;
+      font-size: 60px;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+    .move-icon {
+      height: 60px;
+    }
+
+    .move-button {
+      background-color: transparent;
+      width: 150px;
+      height: 150px;
+      border: 3px solid white;
+      border-radius: 75px;
+      margin-right: 20px;
+      margin-bottom: 25px;
+      cursor: pointer;
+    }
+
+
+    
+    .result {
+      color:  white;
+      font-family: arial;
+      font-size: 27px;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .move {
+      color: rgb(193, 209, 255);
+      margin-bottom: 50px;
+
+    }
+    .score {
+      color: white;
+    }
+    .reset-score-button,
+    .auto-play-button {
+      padding: 10px 15px;
+      font-size: 16px;
+      font-weight: bold; 
+      background-color: rgb(9, 226, 255);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+
+    }
+
+    
+  .yes-button {
+    background-color: rgb(255, 41, 41);
+    color: black;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-weight: 900;
+    font-style: italic;
+    border: navy;
+    border-radius: 40px;
+    cursor: pointer;
+  }
+
+  .no-button {
+    background-color: rgb(45, 255, 26);
+    color: black;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-weight: 900;
+    font-style: italic;
+    border: navy;
+    border-radius: 40px;
+    cursor: pointer;
+  }
+
+  .confirmation-text {
+   margin-top: 20px;
+   font-size: 20px;
+   font-family: arial;
+   font-weight: bolder;
+   color: rgb(255, 2, 2);
+  }
+
+
+    
+@media (max-width: 680px) {
+  .title {
+    width: 100%;
+    font-size: 40px;
+    margin-top: 0;
+    background-color: aqua;
+    width: 340px;
+    color: black;
+    padding: 10px 15px;
+  }
+   .image-icon {
+      height: 40px;
+    }
+.move-button {
+      background-color: transparent;
+      width: 90px;
+      height: 90px;
+      border: 3px solid white;
+      border-radius: 45px;
+      margin-right: 20px;
+      margin-bottom: 25px;
+      cursor: pointer;
+}
+
+  
+  .yes-button {
+    background-color: rgb(255, 41, 41);
+    color: black;
+    font-size: 16px;
+    padding: 8px 12px;
+    margin-top: 10px;
+    margin-right: 10px;
+    font-weight: 900;
+    font-style: italic;
+    border: navy;
+    border-radius: 40px;
+
+    cursor: pointer;
+  }
+
+  .no-button {
+   background-color: rgb(48, 255, 41);
+    color: black;
+    font-size: 16px;
+    padding: 8px 14px;
+    margin-top: 10px;
+    font-weight: 900;
+    font-style: italic;
+    border: navy;
+    border-radius: 40px;
+    cursor: pointer;
+  }
+
+  .confirmation-text {
+   margin-top: 15px;
+   font-size: 17px;
+   font-family: arial;
+   font-weight: bolder;
+   color: rgb(255, 2, 2);
+  }
+
+
+
+}
+
